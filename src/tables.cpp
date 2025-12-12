@@ -5,7 +5,7 @@
 #include "uvn_chessmovegen/tables.hpp"
 #include "uvn_chessmovegen/position.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess {
 
 // Directions for all knight moves.
 constexpr
@@ -335,4 +335,4 @@ Key compute_key(const Position& pos)
   return k;
 }
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

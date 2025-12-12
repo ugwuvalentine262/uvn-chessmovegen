@@ -3,7 +3,7 @@
 #include "uvn_chessmovegen/movelist.hpp"
 #include "uvn_chessmovegen/tables.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess::movegen {
 
 /// @brief board status keeps information about some
 ///  compile-time info of a position object.
@@ -316,4 +316,4 @@ void MoveGenerator<WhatToDoWithMove>::generate()
 template class MoveGenerator<MoveCount>;
 template class MoveGenerator<MoveList>;
 
-} // namespace uvn::cmg
+} // namespace uvn::chess::movegen

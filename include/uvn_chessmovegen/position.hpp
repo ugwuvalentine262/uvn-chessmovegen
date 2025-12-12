@@ -3,7 +3,7 @@
 #include "tables.hpp"
 #include "types.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess {
 
 /// THE STATE-INFO HOLDS IMPORTANT INFORMATION ABOUT
 /// A CHESS POSITION THAT ARE COSTLY TO UPDATE WHEN RETRACTING
@@ -354,4 +354,4 @@ public:
   {}
 };
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

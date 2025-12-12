@@ -5,7 +5,8 @@
 
 #include "uvn_chessmovegen.hpp"
 
-using namespace uvn::cmg;
+using namespace uvn::chess;
+using namespace movegen;
 
 using BenchmarkSuite = std::vector<std::string>;
 

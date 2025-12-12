@@ -9,7 +9,7 @@
   #include <intrin.h> // Microsoft header for _BitScanForward64()
 #endif
 
-namespace uvn::cmg {
+namespace uvn::chess {
 
 typedef uint64_t Key;
 
@@ -362,133 +362,133 @@ public:
   BitBoard() =default;
 };
 
-} // namespace uvn::cmg
+} // namespace uvn::chess
 
 // overloaded operator returns the castling right configuration of
 // the given color with respect to the specified castling right.
-constexpr uvn::cmg::CastlingRights operator&(uvn::cmg::Color c, uvn::cmg::CastlingRights cr)
+constexpr uvn::chess::CastlingRights operator&(uvn::chess::Color c, uvn::chess::CastlingRights cr)
 {
-  return uvn::cmg::CastlingRights((c == uvn::cmg::WHITE ? uvn::cmg::WHITE_CASTLING : uvn::cmg::BLACK_CASTLING) & cr);
+  return uvn::chess::CastlingRights((c == uvn::chess::WHITE ? uvn::chess::WHITE_CASTLING : uvn::chess::BLACK_CASTLING) & cr);
 }
 
 // overloaded operator returns the addition of the given directions.
-constexpr uvn::cmg::Direction operator+(uvn::cmg::Direction d1, uvn::cmg::Direction d2)
+constexpr uvn::chess::Direction operator+(uvn::chess::Direction d1, uvn::chess::Direction d2)
 {
-  return uvn::cmg::Direction(int(d1) + int(d2));
+  return uvn::chess::Direction(int(d1) + int(d2));
 }
 
 // returns the multiplication of the given direction
 // by the specified integer.
-constexpr uvn::cmg::Direction operator*(uvn::cmg::Direction d, int i)
+constexpr uvn::chess::Direction operator*(uvn::chess::Direction d, int i)
 {
-  return uvn::cmg::Direction(int(d) * i);
+  return uvn::chess::Direction(int(d) * i);
 }
 
 // overloaded operator returns the negation of the given directions.
-constexpr uvn::cmg::Direction operator-(uvn::cmg::Direction d)
+constexpr uvn::chess::Direction operator-(uvn::chess::Direction d)
 {
-  return uvn::cmg::Direction(-int(d));
+  return uvn::chess::Direction(-int(d));
 }
 
 // overloaded operator returns a color which is the reverse
 // or opposite of the specified color.
-constexpr uvn::cmg::Color operator~(uvn::cmg::Color c)
+constexpr uvn::chess::Color operator~(uvn::chess::Color c)
 {
-  return uvn::cmg::Color(c ^ uvn::cmg::BLACK);
+  return uvn::chess::Color(c ^ uvn::chess::BLACK);
 }
 
 // overloaded operator returns a pieces, formed by merging the given
 // piece-type with the specified color.
-constexpr uvn::cmg::Piece operator&(uvn::cmg::PieceType pt, uvn::cmg::Color c)
+constexpr uvn::chess::Piece operator&(uvn::chess::PieceType pt, uvn::chess::Color c)
 {
-  return uvn::cmg::Piece((c << 3) | pt);
+  return uvn::chess::Piece((c << 3) | pt);
 }
 
 // an overloaded increment operator increases the
 // specified Rank to the next level.
 // note that this operation does not test for the
 // the validity of the resulting Rank.
-inline uvn::cmg::Rank operator++(uvn::cmg::Rank& r)
+inline uvn::chess::Rank operator++(uvn::chess::Rank& r)
 {
-  return r = uvn::cmg::Rank(int8_t(r) + 1);
+  return r = uvn::chess::Rank(int8_t(r) + 1);
 }
 
 // an overloaded decrement operator reduces the specified
 // Rank to the next level(previous).
 // note that this operation does not test for the
 // the validity of the resulting Rank.
-inline uvn::cmg::Rank operator--(uvn::cmg::Rank& r)
+inline uvn::chess::Rank operator--(uvn::chess::Rank& r)
 {
-  return r = uvn::cmg::Rank(int8_t(r) - 1);
+  return r = uvn::chess::Rank(int8_t(r) - 1);
 }
 
 // an overloaded increment operator increases the
 // specified File to the next (upper) level.
 // note that this operation does not test for the
 // the validity of the resulting File.
-inline uvn::cmg::File operator++(uvn::cmg::File& f)
+inline uvn::chess::File operator++(uvn::chess::File& f)
 {
-  return f = uvn::cmg::File(int8_t(f) + 1);
+  return f = uvn::chess::File(int8_t(f) + 1);
 }
 
 // an overloaded decrement operator reduces the specified
 // File to the next (lower) level.
 // note that this operation does not test for the
 // the validity of the resulting File.
-inline uvn::cmg::File operator--(uvn::cmg::File& f)
+inline uvn::chess::File operator--(uvn::chess::File& f)
 {
-  return f = uvn::cmg::File(int8_t(f) - 1);
+  return f = uvn::chess::File(int8_t(f) - 1);
 }
 
 // the 1's complement operator of a square
 // returns a square with the same file, but an opposite
 // Rank to that of the given square.
-constexpr uvn::cmg::Square operator~(uvn::cmg::Square s)
+constexpr uvn::chess::Square operator~(uvn::chess::Square s)
 {
-  return uvn::cmg::Square(s ^ 56);
+  return uvn::chess::Square(s ^ 56);
 }
 
 // this operator returns the given square, relative
 // to the specified color. ie, if the color is white, it
 // returns the square unchanged, otherwise it returns
 // the flipped version of the square. see operator~(Square).
-constexpr uvn::cmg::Square operator&(uvn::cmg::Square s, uvn::cmg::Color c)
+constexpr uvn::chess::Square operator&(uvn::chess::Square s, uvn::chess::Color c)
 {
-  return c ^ uvn::cmg::BLACK ? s : ~s;
+  return c ^ uvn::chess::BLACK ? s : ~s;
 }
 
 // returns the square at the location of Direction d
 // from Square s.
-constexpr uvn::cmg::Square operator+(uvn::cmg::Square s, uvn::cmg::Direction d)
+constexpr uvn::chess::Square operator+(uvn::chess::Square s, uvn::chess::Direction d)
 {
-  return uvn::cmg::Square(int(s) + d);
+  return uvn::chess::Square(int(s) + d);
 }
 
 // returns the square at the opposite location of
 // Direction d, from Square s.
-constexpr uvn::cmg::Square operator-(uvn::cmg::Square s, uvn::cmg::Direction d)
+constexpr uvn::chess::Square operator-(uvn::chess::Square s, uvn::chess::Direction d)
 {
-  return uvn::cmg::Square(int(s) - d);
+  return uvn::chess::Square(int(s) - d);
 }
 
 // operator returns the square to the north of the given
 // square if the color is white, otherwise it returns
 // the square to the south.
-constexpr uvn::cmg::Square operator+(uvn::cmg::Square s, uvn::cmg::Color c)
+constexpr uvn::chess::Square operator+(uvn::chess::Square s, uvn::chess::Color c)
 {
-  return s + (c ^ uvn::cmg::BLACK ? uvn::cmg::NORTH : uvn::cmg::SOUTH);
+  return s + (c ^ uvn::chess::BLACK ? uvn::chess::NORTH : uvn::chess::SOUTH);
 }
 
 // increment operator increases the
 // specified Square to the next level.
 // note that this operation does not test for the
 // the validity of the resulting Square.
-inline uvn::cmg::Square operator++(uvn::cmg::Square& s)
+inline uvn::chess::Square operator++(uvn::chess::Square& s)
 {
-  return s = uvn::cmg::Square(int(s) + 1);
+  return s = uvn::chess::Square(int(s) + 1);
 }
 
-namespace uvn::cmg {
+namespace uvn::chess {
 
 /// @return the type of the specified piece.
 constexpr PieceType type_of(Piece pc)
@@ -619,4 +619,4 @@ inline T yield(std::stringstream& ss)
   return value;
 }
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

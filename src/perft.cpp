@@ -3,7 +3,9 @@
 #include "uvn_chessmovegen/movelist.hpp"
 #include "uvn_chessmovegen/movegen.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess {
+
+using namespace movegen;
 
 // the search routine for non-root positions.
 template<int Depth> uint64_t qperft(Position&);
@@ -68,4 +70,4 @@ uint64_t perft(Position& pos, int depth) {
                     : Perft<10>(pos).nodes;
 }
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

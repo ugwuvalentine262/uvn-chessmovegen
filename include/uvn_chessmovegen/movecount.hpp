@@ -5,7 +5,7 @@
 #include "position.hpp"
 #include "types.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess::movegen {
 
 /// THIS CLASS IS USED BY THE PERFT UTILITY
 /// TO COUNT MOVES AT THE LEAF NODES.
@@ -49,4 +49,4 @@ public:
   {}
 };
 
-} // namespace uvn::cmg
+} // namespace uvn::chess::movegen

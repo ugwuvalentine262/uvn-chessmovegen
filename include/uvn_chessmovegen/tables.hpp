@@ -2,7 +2,7 @@
 
 #include "types.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess {
 namespace Tables {
 
 /// THIS CLASS HOLDS ALL MAGIC BITBOARDS
@@ -218,4 +218,4 @@ inline Key castling_key(int cr)
   return Tables::Zobrist::castling__[cr];
 }
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

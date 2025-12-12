@@ -1,6 +1,6 @@
 #include "uvn_chessmovegen/position.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess {
 
 // a list of all possible chess pieces.
 const Piece all_pieces__[] =
@@ -332,4 +332,4 @@ void Position::undo_move(MoveInfo& mi)
   si__ = mi.si__; // update state-info.
 }
 
-} // namespace uvn::cmg
+} // namespace uvn::chess

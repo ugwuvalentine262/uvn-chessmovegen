@@ -3,7 +3,7 @@
 #include "position.hpp"
 #include "types.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess::movegen {
 
 /** A SIMPLE CLASS USED FOR THE EFFICIENT
   STORAGE OF GENERATED MOVES, AS WELL AS SUPPORT
@@ -88,4 +88,4 @@ public:
   {}
 };
 
-} // namespace uvn::cmg
+} // namespace uvn::chess::movegen

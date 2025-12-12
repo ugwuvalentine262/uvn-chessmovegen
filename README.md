@@ -38,7 +38,8 @@
 
   #include "uvn_chessmovegen.hpp"
 
-  using namespace uvn::cmg;
+  using namespace uvn::chess::movegen;
+  using namespace uvn::chess;
 
   int main() 
   {

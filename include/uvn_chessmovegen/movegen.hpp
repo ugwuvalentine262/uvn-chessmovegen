@@ -2,7 +2,7 @@
 
 #include "position.hpp"
 
-namespace uvn::cmg {
+namespace uvn::chess::movegen {
 
 /// THE MOVE-GENERATOR CLASS WHICH GENERATES ALL LEGAL
 /// MOVES GIVEN A CHESS POSITION.
@@ -68,4 +68,4 @@ public:
   MoveGenerator(const Position&);
 };
 
-} // namespace uvn::cmg
+} // namespace uvn::chess::movegen
