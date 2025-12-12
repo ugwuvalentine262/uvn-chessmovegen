@@ -1,6 +1,6 @@
 # UVN-CHESSMOVEGEN 
 
-  Copyright (c) 2025 Ugwu Valentine Nna-Nnaya. All rights reserved.
+  Copyright (c) 2025 Ugwu Valentine Nnannaya. All rights reserved.
 
   This project is licensed under the **MIT License**. See LICENSE.txt file for more details.
 
