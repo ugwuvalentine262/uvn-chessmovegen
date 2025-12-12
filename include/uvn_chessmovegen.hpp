@@ -1,4 +1,4 @@
-#pragma 
+#pragma once
 
 #include "uvn_chessmovegen/movecount.hpp"
 #include "uvn_chessmovegen/movelist.hpp"
