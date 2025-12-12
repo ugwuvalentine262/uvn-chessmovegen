@@ -1,8 +1,8 @@
 #pragma 
 
-#include "uvn_cmg/movecount.hpp"
-#include "uvn_cmg/movelist.hpp"
-#include "uvn_cmg/position.hpp"
-#include "uvn_cmg/tables.hpp"
-#include "uvn_cmg/types.hpp"
-#include "uvn_cmg/perft.hpp"
+#include "uvn_chessmovegen/movecount.hpp"
+#include "uvn_chessmovegen/movelist.hpp"
+#include "uvn_chessmovegen/position.hpp"
+#include "uvn_chessmovegen/tables.hpp"
+#include "uvn_chessmovegen/types.hpp"
+#include "uvn_chessmovegen/perft.hpp"

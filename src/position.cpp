@@ -1,4 +1,4 @@
-#include "uvn_cmg/position.hpp"
+#include "uvn_chessmovegen/position.hpp"
 
 namespace uvn::cmg {
 

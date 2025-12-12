@@ -2,8 +2,8 @@
 #include <cstring>
 #include <random>
 
-#include "uvn_cmg/tables.hpp"
-#include "uvn_cmg/position.hpp"
+#include "uvn_chessmovegen/tables.hpp"
+#include "uvn_chessmovegen/position.hpp"
 
 namespace uvn::cmg {
 

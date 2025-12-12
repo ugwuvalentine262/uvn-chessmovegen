@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-#include "uvn_cmg.hpp"
+#include "uvn_chessmovegen.hpp"
 
 using namespace uvn::cmg;
 

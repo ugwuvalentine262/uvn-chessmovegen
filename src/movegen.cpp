@@ -1,7 +1,7 @@
-#include "uvn_cmg/movegen.hpp"
-#include "uvn_cmg/movecount.hpp"
-#include "uvn_cmg/movelist.hpp"
-#include "uvn_cmg/tables.hpp"
+#include "uvn_chessmovegen/movegen.hpp"
+#include "uvn_chessmovegen/movecount.hpp"
+#include "uvn_chessmovegen/movelist.hpp"
+#include "uvn_chessmovegen/tables.hpp"
 
 namespace uvn::cmg {
 
