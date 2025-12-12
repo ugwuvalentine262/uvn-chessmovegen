@@ -18,9 +18,9 @@ set(UVN_CMG_COMPILER_FLAGS
 )
 
 add_library(chessmovegen STATIC 
-	src/movegen.cpp
-	src/position.cpp
-	src/tables.cpp
+  src/movegen.cpp
+  src/position.cpp
+  src/tables.cpp
   src/perft.cpp
 )
 
