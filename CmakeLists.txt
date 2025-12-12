@@ -10,11 +10,11 @@ option(UVN_CHESSMOVEGEN_BUILD_BENCHMARK "Builds the benchmark source file" ON)
 message(STATUS "UVN_CHESSMOVEGEN_BUILD_BENCHMARK = ${UVN_CHESSMOVEGEN_BUILD_BENCHMARK}")
 
 set(UVN_CHESSMOVEGEN_COMPILER_FLAGS
-  -std=c++20
+  -std=c++23
   -Wall
   -Wextra
   -O2
-  -O3 
+  -O3
 )
 
 add_library(chessmovegen STATIC 
