@@ -6,7 +6,7 @@
 
 ## Overview
 
-  UVN-CHESSMOVEGEN is a very fast chess move generator library implemented in C++, 
+  uvn-chessmovegen is a very fast chess move generator library implemented in C++, 
   for efficient generation of legal moves with minimal latency. This was implemented using 
   BitBoards (uint64_t) with a lot of bitwise operations, which made it a lot faster than mailbox 
   representations. Magic BitBoards were also used for move generation. Even though magic Bitboards 
